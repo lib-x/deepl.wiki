@@ -1,6 +1,8 @@
 ## Translate
 Path `https://api.deepl.com/jsonrpc?method=LMT_handle_jobs`
 
+Header `dl_session=xxx-xxx-xxx-xxx-xxx; `
+
 Method `Post`
 
 Payload 
@@ -71,3 +73,44 @@ Response
     }
 }
 ```
+
+## Termbases（术语表）
+POST https://api.deepl.com/termbases/jsonrpc?method=getTermbases
+
+payload
+```json
+{"jsonrpc":"2.0","method":"getTermbases","params":{},"id":21620018}
+```
+
+response 
+
+```json
+{
+    "result": [
+        {
+            "id": "a102e8d2-862b-4dba-9ecd-ced48f7f06c3",
+            "name": "默认术语表",
+            "rights": "a",
+            "termDictionaries": [],
+            "shared": false,
+            "isAutoTermbase": false
+        },
+        {
+            "id": "3d484dcf-993b-4f63-8689-e91938fa4def",
+            "name": "rust-en-zh",
+            "rights": "a",
+            "termDictionaries": [
+                {
+                    "id": 2,
+                    "languagePair": "en>zh"
+                }
+            ],
+            "shared": false,
+            "isAutoTermbase": false
+        }
+    ],
+    "id": 21620018,
+    "jsonrpc": "2.0"
+}
+```
+
