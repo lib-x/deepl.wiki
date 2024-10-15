@@ -75,6 +75,7 @@ Response
 ```
 
 ## Termbases（术语表）
+### List
 POST https://api.deepl.com/termbases/jsonrpc?method=getTermbases
 
 payload
@@ -110,6 +111,29 @@ response
         }
     ],
     "id": 21620018,
+    "jsonrpc": "2.0"
+}
+```
+### Detail
+POST https://api.deepl.com/termbases/jsonrpc?method=getTermDictionaries
+
+Payload：
+```json
+{"jsonrpc":"2.0","method":"getTermDictionaries","params":{"termbaseId":"3d484dcf-993b-4f63-8689-e91938fa4def"},"id":21620021}
+```
+
+Response
+
+```json
+{
+    "result": [
+        {
+            "id": 2,
+            "languagePair": "en>zh",
+            "entries": "\t测试\ntestsuit\t测试套件"
+        }
+    ],
+    "id": 21620021,
     "jsonrpc": "2.0"
 }
 ```
