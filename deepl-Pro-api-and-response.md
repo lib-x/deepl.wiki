@@ -177,3 +177,5 @@ Response
 }
 ```
 
+ref https://github.com/xiaozhou26/deeplx-pro/blob/main/translator/translate.go
+
